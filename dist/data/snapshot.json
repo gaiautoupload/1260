@@ -1,5 +1,5 @@
 {
-  "as_of": "20261201",
+  "as_of": "20261202",
   "broker": {
     "alias": "R00",
     "public_name": "宏遠",
@@ -7,53 +7,39 @@
   },
   "threshold": 3700000.0,
   "portfolio_totals": {
-    "stock_count": 172,
-    "inventory_shares": 12035970.0,
-    "inventory_lots": 12035.97,
-    "market_value": 780191860.01,
-    "rolling_20d_net_invested": 21265978.14
+    "stock_count": 170,
+    "inventory_shares": 12234944.0,
+    "inventory_lots": 12234.944,
+    "market_value": 798828591.16,
+    "rolling_20d_net_invested": 57080366.77
   },
   "core_stocks": [
     {
       "stock_id": "4573",
       "stock_name": "高明鐵",
-      "close": 388.5,
+      "close": 377.0,
       "action_code": "add",
       "action_label": "加碼",
-      "core_score": 54.0,
-      "inventory": 86393.0,
-      "inventory_retention": 0.3223619403,
-      "market_value": 33563680.5,
-      "rolling_buy": 28253500.0,
-      "rolling_net": 17006000.0,
-      "capital_retention": 0.6019077282,
-      "commitment_ratio": 7.6360810811,
-      "net_amount_1": 13947000.0,
-      "net_amount_5": 14003000.0,
-      "net_amount_10": 13522000.0,
-      "net_amount_20": 17006000.0,
-      "net_vol_1": 36000.0,
-      "net_vol_5": 36000.0,
-      "net_vol_10": 34000.0,
-      "net_vol_20": 44000.0,
+      "core_score": 70.5,
+      "inventory": 105393.0,
+      "inventory_retention": 0.3932574627,
+      "market_value": 39733161.0,
+      "rolling_buy": 35867000.0,
+      "rolling_net": 24619500.0,
+      "capital_retention": 0.686410907,
+      "commitment_ratio": 9.6937837838,
+      "net_amount_1": 7613500.0,
+      "net_amount_5": 21616500.0,
+      "net_amount_10": 21135500.0,
+      "net_amount_20": 24619500.0,
+      "net_vol_1": 19000.0,
+      "net_vol_5": 55000.0,
+      "net_vol_10": 53000.0,
+      "net_vol_20": 63000.0,
       "position_analysis": {
         "build_date": "20250627",
         "build_note": "目前可觀察庫存由零轉正的日期；較早的不可觀察庫存不納入",
         "events": [
-          {
-            "date": "20260814",
-            "side": "reduce",
-            "label": "重大減碼",
-            "net_amount": -3895000.0,
-            "net_lots": -10.0,
-            "event_close": 400.0,
-            "inventory_retention": 0.3202313432835821,
-            "price_impact": {
-              "5": 0.2649999999999999,
-              "10": 0.3225,
-              "20": 0.5625
-            }
-          },
           {
             "date": "20260826",
             "side": "add",
@@ -207,35 +193,49 @@
               "10": null,
               "20": null
             }
+          },
+          {
+            "date": "20261202",
+            "side": "add",
+            "label": "重大加碼",
+            "net_amount": 7613500.0,
+            "net_lots": 19.0,
+            "event_close": 377.0,
+            "inventory_retention": 0.39325746268656714,
+            "price_impact": {
+              "5": null,
+              "10": null,
+              "20": null
+            }
           }
         ],
-        "control_score": 58,
-        "control_samples": 31,
+        "control_score": 64,
+        "control_samples": 28,
         "control_note": "加碼後上漲、減碼後走弱在可用 5／10／20 日窗的方向命中率"
       }
     },
     {
       "stock_id": "7901",
       "stock_name": "大大寬頻",
-      "close": 69.5,
+      "close": 77.0,
       "action_code": "add",
       "action_label": "加碼",
-      "core_score": 44.5,
-      "inventory": 117269.0,
+      "core_score": 66.6,
+      "inventory": 286269.0,
       "inventory_retention": 1.0,
-      "market_value": 8150195.5,
-      "rolling_buy": 7645600.0,
-      "rolling_net": 7645600.0,
+      "market_value": 22042713.0,
+      "rolling_buy": 19347100.0,
+      "rolling_net": 19347100.0,
       "capital_retention": 1.0,
-      "commitment_ratio": 2.0663783784,
-      "net_amount_1": 7645600.0,
-      "net_amount_5": 7645600.0,
-      "net_amount_10": 7645600.0,
-      "net_amount_20": 7645600.0,
-      "net_vol_1": 117000.0,
-      "net_vol_5": 117000.0,
-      "net_vol_10": 117000.0,
-      "net_vol_20": 117000.0,
+      "commitment_ratio": 5.2289459459,
+      "net_amount_1": 11701500.0,
+      "net_amount_5": 19347100.0,
+      "net_amount_10": 19347100.0,
+      "net_amount_20": 19347100.0,
+      "net_vol_1": 169000.0,
+      "net_vol_5": 286000.0,
+      "net_vol_10": 286000.0,
+      "net_vol_20": 286000.0,
       "position_analysis": {
         "build_date": "20260320",
         "build_note": "目前可觀察庫存由零轉正的日期；較早的不可觀察庫存不納入",
@@ -267,6 +267,20 @@
               "10": null,
               "20": null
             }
+          },
+          {
+            "date": "20261202",
+            "side": "add",
+            "label": "重大加碼",
+            "net_amount": 11701500.0,
+            "net_lots": 169.0,
+            "event_close": 77.0,
+            "inventory_retention": 1.0,
+            "price_impact": {
+              "5": null,
+              "10": null,
+              "20": null
+            }
           }
         ],
         "control_score": 100,
@@ -277,25 +291,25 @@
     {
       "stock_id": "7669",
       "stock_name": "碩正科技",
-      "close": 509.0,
-      "action_code": "hold",
-      "action_label": "持有觀察",
-      "core_score": 44.1,
-      "inventory": 69840.0,
+      "close": 500.0,
+      "action_code": "add",
+      "action_label": "加碼",
+      "core_score": 46.0,
+      "inventory": 71840.0,
       "inventory_retention": 1.0,
-      "market_value": 35548560.0,
-      "rolling_buy": 7436000.0,
-      "rolling_net": 7436000.0,
+      "market_value": 35920000.0,
+      "rolling_buy": 8440000.0,
+      "rolling_net": 8440000.0,
       "capital_retention": 1.0,
-      "commitment_ratio": 2.0097297297,
-      "net_amount_1": 0.0,
-      "net_amount_5": 0.0,
-      "net_amount_10": 966000.0,
-      "net_amount_20": 7436000.0,
-      "net_vol_1": 0.0,
-      "net_vol_5": 0.0,
-      "net_vol_10": 2000.0,
-      "net_vol_20": 14000.0,
+      "commitment_ratio": 2.2810810811,
+      "net_amount_1": 1004000.0,
+      "net_amount_5": 1004000.0,
+      "net_amount_10": 1970000.0,
+      "net_amount_20": 8440000.0,
+      "net_vol_1": 2000.0,
+      "net_vol_5": 2000.0,
+      "net_vol_10": 4000.0,
+      "net_vol_20": 16000.0,
       "position_analysis": {
         "build_date": "20260206",
         "build_note": "目前可觀察庫存由零轉正的日期；較早的不可觀察庫存不納入",
@@ -477,13 +491,13 @@
     {
       "stock_id": "7918",
       "stock_name": "創鉅材料",
-      "close": 568.0,
+      "close": 577.0,
       "action_code": "hold",
       "action_label": "持有觀察",
       "core_score": 41.4,
       "inventory": 27679.0,
       "inventory_retention": 1.0,
-      "market_value": 15721672.0,
+      "market_value": 15970783.0,
       "rolling_buy": 6006000.0,
       "rolling_net": 6006000.0,
       "capital_retention": 1.0,
@@ -661,217 +675,31 @@
       }
     },
     {
-      "stock_id": "7929",
-      "stock_name": "碩通",
-      "close": 234.0,
-      "action_code": "trim",
-      "action_label": "減碼（庫存仍穩）",
-      "core_score": 37.4,
-      "inventory": 21973.0,
-      "inventory_retention": 0.9184884839,
-      "market_value": 5141682.0,
-      "rolling_buy": 5957211.5,
-      "rolling_net": 4256211.5,
-      "capital_retention": 0.7144637218,
-      "commitment_ratio": 1.6100571622,
-      "net_amount_1": -450400.0,
-      "net_amount_5": 2111211.5,
-      "net_amount_10": 4256211.5,
-      "net_amount_20": 4256211.5,
-      "net_vol_1": -1950.0,
-      "net_vol_5": 9523.0,
-      "net_vol_10": 19523.0,
-      "net_vol_20": 19523.0,
-      "position_analysis": {
-        "build_date": "20260626",
-        "build_note": "目前可觀察庫存由零轉正的日期；較早的不可觀察庫存不納入",
-        "events": [
-          {
-            "date": "20260626",
-            "side": "add",
-            "label": "重大加碼",
-            "net_amount": 3542100.0,
-            "net_lots": 7.15,
-            "event_close": 702.0,
-            "inventory_retention": 1.0,
-            "price_impact": {
-              "5": -0.23076923076923073,
-              "10": -0.2692307692307693,
-              "20": -0.41880341880341876
-            }
-          },
-          {
-            "date": "20260629",
-            "side": "reduce",
-            "label": "重大減碼",
-            "net_amount": -4310926.0,
-            "net_lots": -6.72,
-            "event_close": 516.0,
-            "inventory_retention": 0.06013986013986014,
-            "price_impact": {
-              "5": 0.1531007751937985,
-              "10": 0.005813953488372103,
-              "20": -0.3236434108527132
-            }
-          },
-          {
-            "date": "20260702",
-            "side": "add",
-            "label": "重大加碼",
-            "net_amount": 679515.0,
-            "net_lots": 1.235,
-            "event_close": 546.0,
-            "inventory_retention": 0.3265734265734266,
-            "price_impact": {
-              "5": -0.02197802197802201,
-              "10": -0.13736263736263732,
-              "20": -0.2655677655677655
-            }
-          },
-          {
-            "date": "20260706",
-            "side": "add",
-            "label": "重大加碼",
-            "net_amount": 465950.0,
-            "net_lots": 0.8,
-            "event_close": 595.0,
-            "inventory_retention": 0.5258741258741259,
-            "price_impact": {
-              "5": -0.12773109243697478,
-              "10": -0.2067226890756303,
-              "20": -0.3285714285714286
-            }
-          },
-          {
-            "date": "20260729",
-            "side": "reduce",
-            "label": "重大減碼",
-            "net_amount": -632000.0,
-            "net_lots": -2.0,
-            "event_close": 323.0,
-            "inventory_retention": 0.34825174825174826,
-            "price_impact": {
-              "5": 0.3931888544891642,
-              "10": 0.49535603715170273,
-              "20": 0.3297213622291022
-            }
-          },
-          {
-            "date": "20261119",
-            "side": "add",
-            "label": "重大加碼",
-            "net_amount": 612000.0,
-            "net_lots": 3.0,
-            "event_close": 204.0,
-            "inventory_retention": 0.7622377622377622,
-            "price_impact": {
-              "5": 0.06862745098039214,
-              "10": null,
-              "20": null
-            }
-          },
-          {
-            "date": "20261120",
-            "side": "add",
-            "label": "重大加碼",
-            "net_amount": 199000.0,
-            "net_lots": 1.0,
-            "event_close": 199.5,
-            "inventory_retention": 0.9020979020979021,
-            "price_impact": {
-              "5": 0.05263157894736836,
-              "10": null,
-              "20": null
-            }
-          },
-          {
-            "date": "20261123",
-            "side": "reduce",
-            "label": "重大減碼",
-            "net_amount": -393000.0,
-            "net_lots": -2.0,
-            "event_close": 200.0,
-            "inventory_retention": 0.6223776223776224,
-            "price_impact": {
-              "5": 0.17500000000000004,
-              "10": null,
-              "20": null
-            }
-          },
-          {
-            "date": "20261124",
-            "side": "add",
-            "label": "重大加碼",
-            "net_amount": 1727000.0,
-            "net_lots": 8.0,
-            "event_close": 230.0,
-            "inventory_retention": 1.0,
-            "price_impact": {
-              "5": 0.017391304347825987,
-              "10": null,
-              "20": null
-            }
-          },
-          {
-            "date": "20261130",
-            "side": "add",
-            "label": "重大加碼",
-            "net_amount": 2537666.5,
-            "net_lots": 11.363,
-            "event_close": 235.0,
-            "inventory_retention": 1.0,
-            "price_impact": {
-              "5": null,
-              "10": null,
-              "20": null
-            }
-          }
-        ],
-        "control_score": 21,
-        "control_samples": 19,
-        "control_note": "加碼後上漲、減碼後走弱在可用 5／10／20 日窗的方向命中率"
-      }
-    },
-    {
       "stock_id": "3595",
       "stock_name": "山太士",
-      "close": 470.5,
-      "action_code": "hold",
-      "action_label": "持有觀察",
-      "core_score": 36.5,
-      "inventory": 50845.0,
-      "inventory_retention": 0.4037977398,
-      "market_value": 23922572.5,
-      "rolling_buy": 15245000.0,
-      "rolling_net": 9771950.0,
-      "capital_retention": 0.6409937684,
-      "commitment_ratio": 4.1202702703,
-      "net_amount_1": 952000.0,
-      "net_amount_5": -511010.0,
-      "net_amount_10": 4753440.0,
-      "net_amount_20": 9771950.0,
-      "net_vol_1": 2000.0,
-      "net_vol_5": -970.0,
-      "net_vol_10": 7350.0,
-      "net_vol_20": 14370.0,
+      "close": 480.5,
+      "action_code": "add",
+      "action_label": "加碼",
+      "core_score": 40.2,
+      "inventory": 53795.0,
+      "inventory_retention": 0.427225871,
+      "market_value": 25848497.5,
+      "rolling_buy": 16815000.0,
+      "rolling_net": 11379100.0,
+      "capital_retention": 0.6767231638,
+      "commitment_ratio": 4.5445945946,
+      "net_amount_1": 1545350.0,
+      "net_amount_5": 2502060.0,
+      "net_amount_10": 6298790.0,
+      "net_amount_20": 11379100.0,
+      "net_vol_1": 2950.0,
+      "net_vol_5": 4960.0,
+      "net_vol_10": 10300.0,
+      "net_vol_20": 17400.0,
       "position_analysis": {
         "build_date": "20251014",
         "build_note": "目前可觀察庫存由零轉正的日期；較早的不可觀察庫存不納入",
         "events": [
-          {
-            "date": "20260807",
-            "side": "add",
-            "label": "重大加碼",
-            "net_amount": 6552500.0,
-            "net_lots": 4.1,
-            "event_close": 1660.0,
-            "inventory_retention": 0.46939762766307397,
-            "price_impact": {
-              "5": -0.16265060240963858,
-              "10": -0.15662650602409633,
-              "20": 0.024096385542168752
-            }
-          },
           {
             "date": "20260812",
             "side": "add",
@@ -1025,35 +853,221 @@
               "10": -0.3468253968253968,
               "20": null
             }
+          },
+          {
+            "date": "20261124",
+            "side": "add",
+            "label": "重大加碼",
+            "net_amount": 5023000.0,
+            "net_lots": 8.02,
+            "event_close": 617.0,
+            "inventory_retention": 0.41150122699873726,
+            "price_impact": {
+              "5": -0.2374392220421394,
+              "10": null,
+              "20": null
+            }
           }
         ],
-        "control_score": 37,
-        "control_samples": 35,
+        "control_score": 36,
+        "control_samples": 33,
+        "control_note": "加碼後上漲、減碼後走弱在可用 5／10／20 日窗的方向命中率"
+      }
+    },
+    {
+      "stock_id": "7929",
+      "stock_name": "碩通",
+      "close": 227.5,
+      "action_code": "add",
+      "action_label": "加碼",
+      "core_score": 39.6,
+      "inventory": 23093.0,
+      "inventory_retention": 0.9653053547,
+      "market_value": 5253657.5,
+      "rolling_buy": 6450911.5,
+      "rolling_net": 4526911.5,
+      "capital_retention": 0.7017475747,
+      "commitment_ratio": 1.7434895946,
+      "net_amount_1": 270700.0,
+      "net_amount_5": 2381911.5,
+      "net_amount_10": 4526911.5,
+      "net_amount_20": 4526911.5,
+      "net_vol_1": 1120.0,
+      "net_vol_5": 10643.0,
+      "net_vol_10": 20643.0,
+      "net_vol_20": 20643.0,
+      "position_analysis": {
+        "build_date": "20260626",
+        "build_note": "目前可觀察庫存由零轉正的日期；較早的不可觀察庫存不納入",
+        "events": [
+          {
+            "date": "20260626",
+            "side": "add",
+            "label": "重大加碼",
+            "net_amount": 3542100.0,
+            "net_lots": 7.15,
+            "event_close": 702.0,
+            "inventory_retention": 1.0,
+            "price_impact": {
+              "5": -0.23076923076923073,
+              "10": -0.2692307692307693,
+              "20": -0.41880341880341876
+            }
+          },
+          {
+            "date": "20260629",
+            "side": "reduce",
+            "label": "重大減碼",
+            "net_amount": -4310926.0,
+            "net_lots": -6.72,
+            "event_close": 516.0,
+            "inventory_retention": 0.06013986013986014,
+            "price_impact": {
+              "5": 0.1531007751937985,
+              "10": 0.005813953488372103,
+              "20": -0.3236434108527132
+            }
+          },
+          {
+            "date": "20260702",
+            "side": "add",
+            "label": "重大加碼",
+            "net_amount": 679515.0,
+            "net_lots": 1.235,
+            "event_close": 546.0,
+            "inventory_retention": 0.3265734265734266,
+            "price_impact": {
+              "5": -0.02197802197802201,
+              "10": -0.13736263736263732,
+              "20": -0.2655677655677655
+            }
+          },
+          {
+            "date": "20260706",
+            "side": "add",
+            "label": "重大加碼",
+            "net_amount": 465950.0,
+            "net_lots": 0.8,
+            "event_close": 595.0,
+            "inventory_retention": 0.5258741258741259,
+            "price_impact": {
+              "5": -0.12773109243697478,
+              "10": -0.2067226890756303,
+              "20": -0.3285714285714286
+            }
+          },
+          {
+            "date": "20260729",
+            "side": "reduce",
+            "label": "重大減碼",
+            "net_amount": -632000.0,
+            "net_lots": -2.0,
+            "event_close": 323.0,
+            "inventory_retention": 0.34825174825174826,
+            "price_impact": {
+              "5": 0.3931888544891642,
+              "10": 0.49535603715170273,
+              "20": 0.3297213622291022
+            }
+          },
+          {
+            "date": "20261119",
+            "side": "add",
+            "label": "重大加碼",
+            "net_amount": 612000.0,
+            "net_lots": 3.0,
+            "event_close": 204.0,
+            "inventory_retention": 0.7622377622377622,
+            "price_impact": {
+              "5": 0.06862745098039214,
+              "10": null,
+              "20": null
+            }
+          },
+          {
+            "date": "20261120",
+            "side": "add",
+            "label": "重大加碼",
+            "net_amount": 199000.0,
+            "net_lots": 1.0,
+            "event_close": 199.5,
+            "inventory_retention": 0.9020979020979021,
+            "price_impact": {
+              "5": 0.05263157894736836,
+              "10": null,
+              "20": null
+            }
+          },
+          {
+            "date": "20261123",
+            "side": "reduce",
+            "label": "重大減碼",
+            "net_amount": -393000.0,
+            "net_lots": -2.0,
+            "event_close": 200.0,
+            "inventory_retention": 0.6223776223776224,
+            "price_impact": {
+              "5": 0.17500000000000004,
+              "10": null,
+              "20": null
+            }
+          },
+          {
+            "date": "20261124",
+            "side": "add",
+            "label": "重大加碼",
+            "net_amount": 1727000.0,
+            "net_lots": 8.0,
+            "event_close": 230.0,
+            "inventory_retention": 1.0,
+            "price_impact": {
+              "5": 0.017391304347825987,
+              "10": null,
+              "20": null
+            }
+          },
+          {
+            "date": "20261130",
+            "side": "add",
+            "label": "重大加碼",
+            "net_amount": 2537666.5,
+            "net_lots": 11.363,
+            "event_close": 235.0,
+            "inventory_retention": 1.0,
+            "price_impact": {
+              "5": null,
+              "10": null,
+              "20": null
+            }
+          }
+        ],
+        "control_score": 21,
+        "control_samples": 19,
         "control_note": "加碼後上漲、減碼後走弱在可用 5／10／20 日窗的方向命中率"
       }
     },
     {
       "stock_id": "7915",
       "stock_name": "廌家",
-      "close": 225.0,
+      "close": 213.0,
       "action_code": "add",
       "action_label": "加碼",
-      "core_score": 33.3,
-      "inventory": 17786.0,
+      "core_score": 34.7,
+      "inventory": 21054.0,
       "inventory_retention": 1.0,
-      "market_value": 4001850.0,
-      "rolling_buy": 1750345.0,
-      "rolling_net": 1750345.0,
+      "market_value": 4484502.0,
+      "rolling_buy": 2494409.0,
+      "rolling_net": 2494409.0,
       "capital_retention": 1.0,
-      "commitment_ratio": 0.4730662162,
-      "net_amount_1": 507482.5,
-      "net_amount_5": 1586969.0,
-      "net_amount_10": 1739897.5,
-      "net_amount_20": 1750345.0,
-      "net_vol_1": 2175.0,
-      "net_vol_5": 8363.0,
-      "net_vol_10": 9386.0,
-      "net_vol_20": 9436.0,
+      "commitment_ratio": 0.6741645946,
+      "net_amount_1": 744874.0,
+      "net_amount_5": 2330983.0,
+      "net_amount_10": 2484031.5,
+      "net_amount_20": 2494409.0,
+      "net_vol_1": 3268.0,
+      "net_vol_5": 11626.0,
+      "net_vol_10": 12650.0,
+      "net_vol_20": 12701.0,
       "position_analysis": {
         "build_date": "20260428",
         "build_note": "目前可觀察庫存由零轉正的日期；較早的不可觀察庫存不納入",
@@ -1197,6 +1211,20 @@
               "10": null,
               "20": null
             }
+          },
+          {
+            "date": "20261202",
+            "side": "add",
+            "label": "重大加碼",
+            "net_amount": 744874.0,
+            "net_lots": 3.268,
+            "event_close": 213.0,
+            "inventory_retention": 1.0,
+            "price_impact": {
+              "5": null,
+              "10": null,
+              "20": null
+            }
           }
         ],
         "control_score": 32,
@@ -1205,38 +1233,38 @@
       }
     },
     {
-      "stock_id": "7974",
-      "stock_name": "數聯資安",
-      "close": 135.5,
+      "stock_id": "3585",
+      "stock_name": "聯致",
+      "close": 44.35,
       "action_code": "new",
       "action_label": "新建倉",
-      "core_score": 31.1,
-      "inventory": 4700.0,
+      "core_score": 33.4,
+      "inventory": 1229.0,
       "inventory_retention": 1.0,
-      "market_value": 636850.0,
-      "rolling_buy": 582124.0,
-      "rolling_net": 582124.0,
-      "capital_retention": 1.0,
-      "commitment_ratio": 0.1573308108,
-      "net_amount_1": 582124.0,
-      "net_amount_5": 582124.0,
-      "net_amount_10": 582124.0,
-      "net_amount_20": 582124.0,
-      "net_vol_1": 4700.0,
-      "net_vol_5": 4700.0,
-      "net_vol_10": 4700.0,
-      "net_vol_20": 4700.0,
+      "market_value": 54506.15,
+      "rolling_buy": 3100417.8999999994,
+      "rolling_net": -353688.7000000007,
+      "capital_retention": 0.0,
+      "commitment_ratio": 0.8379507838,
+      "net_amount_1": 58179.75,
+      "net_amount_5": -84105.45,
+      "net_amount_10": -263072.7000000002,
+      "net_amount_20": -353688.7000000002,
+      "net_vol_1": 1229.0,
+      "net_vol_5": -1740.0,
+      "net_vol_10": -7578.0,
+      "net_vol_20": -9908.0,
       "position_analysis": {
-        "build_date": "20261201",
+        "build_date": "20261202",
         "build_note": "目前可觀察庫存由零轉正的日期；較早的不可觀察庫存不納入",
         "events": [
           {
-            "date": "20261201",
+            "date": "20261202",
             "side": "add",
             "label": "重大加碼",
-            "net_amount": 582124.0,
-            "net_lots": 4.7,
-            "event_close": 135.5,
+            "net_amount": 58179.75,
+            "net_lots": 1.229,
+            "event_close": 44.35,
             "inventory_retention": 1.0,
             "price_impact": {
               "5": null,
@@ -1253,23 +1281,23 @@
     {
       "stock_id": "7878",
       "stock_name": "藥祇",
-      "close": 95.6,
+      "close": 93.3,
       "action_code": "hold",
       "action_label": "持有觀察",
       "core_score": 31.1,
       "inventory": 4000.0,
       "inventory_retention": 1.0,
-      "market_value": 382400.0,
+      "market_value": 373200.0,
       "rolling_buy": 973192.0,
       "rolling_net": -212958.0,
       "capital_retention": 0.0,
       "commitment_ratio": 0.2630248649,
       "net_amount_1": 0.0,
-      "net_amount_5": 80642.5,
+      "net_amount_5": 142892.5,
       "net_amount_10": -212958.0,
       "net_amount_20": -212958.0,
       "net_vol_1": 0.0,
-      "net_vol_5": 1000.0,
+      "net_vol_5": 1500.0,
       "net_vol_10": -1500.0,
       "net_vol_20": -1500.0,
       "position_analysis": {
@@ -1313,7 +1341,7 @@
             "event_close": 97.2,
             "inventory_retention": 0.8333333333333334,
             "price_impact": {
-              "5": null,
+              "5": -0.040123456790123524,
               "10": null,
               "20": null
             }
@@ -1333,21 +1361,21 @@
             }
           }
         ],
-        "control_score": 50,
-        "control_samples": 2,
+        "control_score": 67,
+        "control_samples": 3,
         "control_note": "加碼後上漲、減碼後走弱在可用 5／10／20 日窗的方向命中率"
       }
     },
     {
       "stock_id": "7801",
       "stock_name": "華芸科技",
-      "close": 53.8,
+      "close": 53.0,
       "action_code": "hold",
       "action_label": "持有觀察",
       "core_score": 30.6,
       "inventory": 17000.0,
       "inventory_retention": 1.0,
-      "market_value": 914600.0,
+      "market_value": 901000.0,
       "rolling_buy": 327400.0,
       "rolling_net": 327400.0,
       "capital_retention": 1.0,
@@ -1429,13 +1457,13 @@
     {
       "stock_id": "7912",
       "stock_name": "新聿科",
-      "close": 196.0,
+      "close": 186.0,
       "action_code": "hold",
       "action_label": "持有觀察",
       "core_score": 30.5,
       "inventory": 1310.0,
       "inventory_retention": 1.0,
-      "market_value": 256760.0,
+      "market_value": 243660.0,
       "rolling_buy": 254000.0,
       "rolling_net": 254000.0,
       "capital_retention": 1.0,
@@ -1629,24 +1657,24 @@
     {
       "stock_id": "6610",
       "stock_name": "安成生技",
-      "close": 15.15,
+      "close": 14.85,
       "action_code": "hold",
       "action_label": "持有觀察",
       "core_score": 30.4,
       "inventory": 48000.0,
       "inventory_retention": 1.0,
-      "market_value": 727200.0,
+      "market_value": 712800.0,
       "rolling_buy": 197050.0,
       "rolling_net": 197050.0,
       "capital_retention": 1.0,
       "commitment_ratio": 0.0532567568,
       "net_amount_1": 0.0,
-      "net_amount_5": 27250.0,
-      "net_amount_10": 179850.0,
+      "net_amount_5": 0.0,
+      "net_amount_10": 147350.0,
       "net_amount_20": 197050.0,
       "net_vol_1": 0.0,
-      "net_vol_5": 2000.0,
-      "net_vol_10": 12000.0,
+      "net_vol_5": 0.0,
+      "net_vol_10": 10000.0,
       "net_vol_20": 13000.0,
       "position_analysis": {
         "build_date": "20260916",
@@ -1815,13 +1843,13 @@
     {
       "stock_id": "7763",
       "stock_name": "崇舜",
-      "close": 125.0,
+      "close": 124.5,
       "action_code": "hold",
       "action_label": "持有觀察",
       "core_score": 30.3,
       "inventory": 4192.0,
       "inventory_retention": 1.0,
-      "market_value": 524000.0,
+      "market_value": 521904.0,
       "rolling_buy": 141500.0,
       "rolling_net": 141500.0,
       "capital_retention": 1.0,
@@ -2013,61 +2041,15 @@
       }
     },
     {
-      "stock_id": "7975",
-      "stock_name": "佳宸",
-      "close": 1095.0,
-      "action_code": "new",
-      "action_label": "新建倉",
-      "core_score": 30.3,
-      "inventory": 120.0,
-      "inventory_retention": 1.0,
-      "market_value": 131400.0,
-      "rolling_buy": 134250.0,
-      "rolling_net": 134250.0,
-      "capital_retention": 1.0,
-      "commitment_ratio": 0.0362837838,
-      "net_amount_1": 134250.0,
-      "net_amount_5": 134250.0,
-      "net_amount_10": 134250.0,
-      "net_amount_20": 134250.0,
-      "net_vol_1": 120.0,
-      "net_vol_5": 120.0,
-      "net_vol_10": 120.0,
-      "net_vol_20": 120.0,
-      "position_analysis": {
-        "build_date": "20261201",
-        "build_note": "目前可觀察庫存由零轉正的日期；較早的不可觀察庫存不納入",
-        "events": [
-          {
-            "date": "20261201",
-            "side": "add",
-            "label": "重大加碼",
-            "net_amount": 134250.0,
-            "net_lots": 0.12,
-            "event_close": 1095.0,
-            "inventory_retention": 1.0,
-            "price_impact": {
-              "5": null,
-              "10": null,
-              "20": null
-            }
-          }
-        ],
-        "control_score": null,
-        "control_samples": 0,
-        "control_note": "加碼後上漲、減碼後走弱在可用 5／10／20 日窗的方向命中率"
-      }
-    },
-    {
       "stock_id": "7876",
       "stock_name": "鼎晉生技",
-      "close": 69.3,
+      "close": 58.7,
       "action_code": "hold",
       "action_label": "持有觀察",
       "core_score": 30.1,
       "inventory": 1000.0,
       "inventory_retention": 1.0,
-      "market_value": 69300.0,
+      "market_value": 58700.0,
       "rolling_buy": 61800.0,
       "rolling_net": 61800.0,
       "capital_retention": 1.0,
@@ -2107,23 +2089,23 @@
     {
       "stock_id": "6580",
       "stock_name": "台睿",
-      "close": 11.15,
+      "close": 10.75,
       "action_code": "hold",
       "action_label": "持有觀察",
       "core_score": 30.1,
       "inventory": 5000.0,
       "inventory_retention": 1.0,
-      "market_value": 55750.0,
+      "market_value": 53750.0,
       "rolling_buy": 61000.0,
       "rolling_net": 61000.0,
       "capital_retention": 1.0,
       "commitment_ratio": 0.0164864865,
       "net_amount_1": 0.0,
-      "net_amount_5": 61000.0,
+      "net_amount_5": 0.0,
       "net_amount_10": 61000.0,
       "net_amount_20": 61000.0,
       "net_vol_1": 0.0,
-      "net_vol_5": 5000.0,
+      "net_vol_5": 0.0,
       "net_vol_10": 5000.0,
       "net_vol_20": 5000.0,
       "position_analysis": {
@@ -2139,27 +2121,27 @@
             "event_close": 12.35,
             "inventory_retention": 1.0,
             "price_impact": {
-              "5": null,
+              "5": -0.12955465587044535,
               "10": null,
               "20": null
             }
           }
         ],
-        "control_score": null,
-        "control_samples": 0,
+        "control_score": 0,
+        "control_samples": 1,
         "control_note": "加碼後上漲、減碼後走弱在可用 5／10／20 日窗的方向命中率"
       }
     },
     {
       "stock_id": "6407",
       "stock_name": "相互",
-      "close": 14.7,
+      "close": 14.5,
       "action_code": "hold",
       "action_label": "持有觀察",
       "core_score": 30.0,
       "inventory": 478500.0,
       "inventory_retention": 1.0,
-      "market_value": 7033950.0,
+      "market_value": 6938250.0,
       "rolling_buy": 0.0,
       "rolling_net": 0.0,
       "capital_retention": 0.0,
@@ -2353,13 +2335,13 @@
     {
       "stock_id": "7886",
       "stock_name": "科建",
-      "close": 79.0,
+      "close": 80.5,
       "action_code": "hold",
       "action_label": "持有觀察",
       "core_score": 30.0,
       "inventory": 27180.0,
       "inventory_retention": 1.0,
-      "market_value": 2147220.0,
+      "market_value": 2187990.0,
       "rolling_buy": 0.0,
       "rolling_net": 0.0,
       "capital_retention": 0.0,
@@ -2669,13 +2651,13 @@
     {
       "stock_id": "7902",
       "stock_name": "宇越生醫*",
-      "close": 26.2,
+      "close": 27.0,
       "action_code": "hold",
       "action_label": "持有觀察",
       "core_score": 30.0,
       "inventory": 62000.0,
       "inventory_retention": 1.0,
-      "market_value": 1624400.0,
+      "market_value": 1674000.0,
       "rolling_buy": 0.0,
       "rolling_net": 0.0,
       "capital_retention": 0.0,
@@ -2869,13 +2851,13 @@
     {
       "stock_id": "6832",
       "stock_name": "金鼎科",
-      "close": 62.0,
+      "close": 62.2,
       "action_code": "hold",
       "action_label": "持有觀察",
       "core_score": 30.0,
       "inventory": 21107.0,
       "inventory_retention": 1.0,
-      "market_value": 1308634.0,
+      "market_value": 1312855.4000000001,
       "rolling_buy": 0.0,
       "rolling_net": 0.0,
       "capital_retention": 0.0,
@@ -3199,13 +3181,13 @@
     {
       "stock_id": "7896",
       "stock_name": "喬越",
-      "close": 135.0,
+      "close": 134.0,
       "action_code": "hold",
       "action_label": "持有觀察",
       "core_score": 30.0,
       "inventory": 8000.0,
       "inventory_retention": 1.0,
-      "market_value": 1080000.0,
+      "market_value": 1072000.0,
       "rolling_buy": 0.0,
       "rolling_net": 0.0,
       "capital_retention": 0.0,
@@ -3399,13 +3381,13 @@
     {
       "stock_id": "6980",
       "stock_name": "鐳洋科技",
-      "close": 114.5,
+      "close": 118.5,
       "action_code": "hold",
       "action_label": "持有觀察",
       "core_score": 30.0,
       "inventory": 6000.0,
       "inventory_retention": 1.0,
-      "market_value": 687000.0,
+      "market_value": 711000.0,
       "rolling_buy": 0.0,
       "rolling_net": 0.0,
       "capital_retention": 0.0,
@@ -3501,13 +3483,13 @@
     {
       "stock_id": "8298",
       "stock_name": "威睿",
-      "close": 32.75,
+      "close": 31.35,
       "action_code": "hold",
       "action_label": "持有觀察",
       "core_score": 30.0,
       "inventory": 15000.0,
       "inventory_retention": 1.0,
-      "market_value": 491250.0,
+      "market_value": 470250.0,
       "rolling_buy": 0.0,
       "rolling_net": 0.0,
       "capital_retention": 0.0,
@@ -3677,13 +3659,13 @@
     {
       "stock_id": "7761",
       "stock_name": "三大未來",
-      "close": 35.15,
+      "close": 35.25,
       "action_code": "hold",
       "action_label": "持有觀察",
       "core_score": 30.0,
       "inventory": 6000.0,
       "inventory_retention": 1.0,
-      "market_value": 210900.0,
+      "market_value": 211500.0,
       "rolling_buy": 0.0,
       "rolling_net": 0.0,
       "capital_retention": 0.0,
@@ -3737,13 +3719,13 @@
     {
       "stock_id": "7773",
       "stock_name": "富禾生醫",
-      "close": 21.55,
+      "close": 20.45,
       "action_code": "hold",
       "action_label": "持有觀察",
       "core_score": 30.0,
       "inventory": 5000.0,
       "inventory_retention": 1.0,
-      "market_value": 107750.0,
+      "market_value": 102250.0,
       "rolling_buy": 0.0,
       "rolling_net": 0.0,
       "capital_retention": 0.0,
@@ -3829,13 +3811,13 @@
     {
       "stock_id": "8058",
       "stock_name": "耐特",
-      "close": 74.5,
+      "close": 75.2,
       "action_code": "hold",
       "action_label": "持有觀察",
       "core_score": 30.0,
       "inventory": 1000.0,
       "inventory_retention": 1.0,
-      "market_value": 74500.0,
+      "market_value": 75200.0,
       "rolling_buy": 0.0,
       "rolling_net": 0.0,
       "capital_retention": 0.0,
@@ -3871,139 +3853,223 @@
         "control_samples": 3,
         "control_note": "加碼後上漲、減碼後走弱在可用 5／10／20 日窗的方向命中率"
       }
+    },
+    {
+      "stock_id": "6935",
+      "stock_name": "王子製藥",
+      "close": 24.65,
+      "action_code": "hold",
+      "action_label": "持有觀察",
+      "core_score": 30.0,
+      "inventory": 3000.0,
+      "inventory_retention": 1.0,
+      "market_value": 73950.0,
+      "rolling_buy": 25900.0,
+      "rolling_net": 25900.0,
+      "capital_retention": 1.0,
+      "commitment_ratio": 0.007,
+      "net_amount_1": 0.0,
+      "net_amount_5": 0.0,
+      "net_amount_10": 25900.0,
+      "net_amount_20": 25900.0,
+      "net_vol_1": 0.0,
+      "net_vol_5": 0.0,
+      "net_vol_10": 1000.0,
+      "net_vol_20": 1000.0,
+      "position_analysis": {
+        "build_date": "20260512",
+        "build_note": "目前可觀察庫存由零轉正的日期；較早的不可觀察庫存不納入",
+        "events": [
+          {
+            "date": "20260512",
+            "side": "add",
+            "label": "重大加碼",
+            "net_amount": 30200.0,
+            "net_lots": 1.0,
+            "event_close": 30.0,
+            "inventory_retention": 1.0,
+            "price_impact": {
+              "5": 0.010000000000000009,
+              "10": -0.006666666666666599,
+              "20": 0.04500000000000015
+            }
+          },
+          {
+            "date": "20260930",
+            "side": "add",
+            "label": "重大加碼",
+            "net_amount": 28500.0,
+            "net_lots": 1.0,
+            "event_close": 28.5,
+            "inventory_retention": 1.0,
+            "price_impact": {
+              "5": -0.0017543859649122862,
+              "10": 0.0035087719298245723,
+              "20": -0.0035087719298245723
+            }
+          },
+          {
+            "date": "20261119",
+            "side": "add",
+            "label": "重大加碼",
+            "net_amount": 25900.0,
+            "net_lots": 1.0,
+            "event_close": 24.9,
+            "inventory_retention": 1.0,
+            "price_impact": {
+              "5": 0.002008032128514081,
+              "10": null,
+              "20": null
+            }
+          }
+        ],
+        "control_score": 57,
+        "control_samples": 7,
+        "control_note": "加碼後上漲、減碼後走弱在可用 5／10／20 日窗的方向命中率"
+      }
     }
   ],
   "flow_windows": {
     "1": [
       {
-        "stock_id": "4573",
-        "stock_name": "高明鐵",
-        "buy_amount": 13947000.0,
-        "sell_amount": 0.0,
-        "buy_vol": 36000.0,
-        "sell_vol": 0.0,
-        "net_amount": 13947000.0,
-        "net_vol": 36000.0
-      },
-      {
         "stock_id": "7901",
         "stock_name": "大大寬頻",
-        "buy_amount": 7645600.0,
+        "buy_amount": 11701500.0,
         "sell_amount": 0.0,
-        "buy_vol": 117000.0,
+        "buy_vol": 169000.0,
         "sell_vol": 0.0,
-        "net_amount": 7645600.0,
-        "net_vol": 117000.0
+        "net_amount": 11701500.0,
+        "net_vol": 169000.0
+      },
+      {
+        "stock_id": "4573",
+        "stock_name": "高明鐵",
+        "buy_amount": 7613500.0,
+        "sell_amount": 0.0,
+        "buy_vol": 19000.0,
+        "sell_vol": 0.0,
+        "net_amount": 7613500.0,
+        "net_vol": 19000.0
       },
       {
         "stock_id": "3595",
         "stock_name": "山太士",
-        "buy_amount": 952000.0,
+        "buy_amount": 1570000.0,
+        "sell_amount": 24650.0,
+        "buy_vol": 3000.0,
+        "sell_vol": 50.0,
+        "net_amount": 1545350.0,
+        "net_vol": 2950.0
+      },
+      {
+        "stock_id": "7669",
+        "stock_name": "碩正科技",
+        "buy_amount": 1004000.0,
         "sell_amount": 0.0,
         "buy_vol": 2000.0,
         "sell_vol": 0.0,
-        "net_amount": 952000.0,
+        "net_amount": 1004000.0,
         "net_vol": 2000.0
       },
       {
-        "stock_id": "7974",
-        "stock_name": "數聯資安",
-        "buy_amount": 582124.0,
+        "stock_id": "7853",
+        "stock_name": "政美應用",
+        "buy_amount": 968500.0,
         "sell_amount": 0.0,
-        "buy_vol": 4700.0,
+        "buy_vol": 3000.0,
         "sell_vol": 0.0,
-        "net_amount": 582124.0,
-        "net_vol": 4700.0
+        "net_amount": 968500.0,
+        "net_vol": 3000.0
       },
       {
         "stock_id": "7915",
         "stock_name": "廌家",
-        "buy_amount": 507482.5,
+        "buy_amount": 744874.0,
         "sell_amount": 0.0,
-        "buy_vol": 2175.0,
+        "buy_vol": 3268.0,
         "sell_vol": 0.0,
-        "net_amount": 507482.5,
-        "net_vol": 2175.0
+        "net_amount": 744874.0,
+        "net_vol": 3268.0
       },
       {
-        "stock_id": "7899",
-        "stock_name": "景美",
-        "buy_amount": 492000.0,
+        "stock_id": "6826",
+        "stock_name": "和淞",
+        "buy_amount": 600000.0,
         "sell_amount": 0.0,
         "buy_vol": 2000.0,
         "sell_vol": 0.0,
-        "net_amount": 492000.0,
+        "net_amount": 600000.0,
         "net_vol": 2000.0
       },
       {
-        "stock_id": "7975",
-        "stock_name": "佳宸",
-        "buy_amount": 134250.0,
+        "stock_id": "7929",
+        "stock_name": "碩通",
+        "buy_amount": 493700.0,
+        "sell_amount": 223000.0,
+        "buy_vol": 2120.0,
+        "sell_vol": 1000.0,
+        "net_amount": 270700.0,
+        "net_vol": 1120.0
+      },
+      {
+        "stock_id": "3585",
+        "stock_name": "聯致",
+        "buy_amount": 58179.75,
         "sell_amount": 0.0,
-        "buy_vol": 120.0,
+        "buy_vol": 1229.0,
         "sell_vol": 0.0,
-        "net_amount": 134250.0,
-        "net_vol": 120.0
+        "net_amount": 58179.75,
+        "net_vol": 1229.0
+      },
+      {
+        "stock_id": "1271",
+        "stock_name": "晨暉生技",
+        "buy_amount": 53600.0,
+        "sell_amount": 0.0,
+        "buy_vol": 1000.0,
+        "sell_vol": 0.0,
+        "net_amount": 53600.0,
+        "net_vol": 1000.0
       },
       {
         "stock_id": "7759",
         "stock_name": "視航生醫",
-        "buy_amount": 107400.0,
+        "buy_amount": 50100.0,
         "sell_amount": 0.0,
-        "buy_vol": 2000.0,
+        "buy_vol": 1000.0,
         "sell_vol": 0.0,
-        "net_amount": 107400.0,
-        "net_vol": 2000.0
+        "net_amount": 50100.0,
+        "net_vol": 1000.0
       },
       {
         "stock_id": "7928",
         "stock_name": "合聖科技*",
-        "buy_amount": 1212.0,
+        "buy_amount": 3819.0,
         "sell_amount": 0.0,
-        "buy_vol": 6.0,
+        "buy_vol": 19.0,
         "sell_vol": 0.0,
-        "net_amount": 1212.0,
-        "net_vol": 6.0
+        "net_amount": 3819.0,
+        "net_vol": 19.0
       },
       {
         "stock_id": "6564",
         "stock_name": "安特羅",
-        "buy_amount": 150.5,
+        "buy_amount": 152.5,
         "sell_amount": 0.0,
         "buy_vol": 10.0,
         "sell_vol": 0.0,
-        "net_amount": 150.5,
+        "net_amount": 152.5,
         "net_vol": 10.0
-      },
-      {
-        "stock_id": "6682",
-        "stock_name": "華旭先進",
-        "buy_amount": 95.8,
-        "sell_amount": 0.0,
-        "buy_vol": 4.0,
-        "sell_vol": 0.0,
-        "net_amount": 95.8,
-        "net_vol": 4.0
-      },
-      {
-        "stock_id": "5267",
-        "stock_name": "龍翩",
-        "buy_amount": 31.75,
-        "sell_amount": 0.0,
-        "buy_vol": 1.0,
-        "sell_vol": 0.0,
-        "net_amount": 31.75,
-        "net_vol": 1.0
       },
       {
         "stock_id": "6622",
         "stock_name": "百聿數碼",
-        "buy_amount": 7.85,
+        "buy_amount": 23.28,
         "sell_amount": 0.0,
-        "buy_vol": 1.0,
+        "buy_vol": 3.0,
         "sell_vol": 0.0,
-        "net_amount": 7.85,
-        "net_vol": 1.0
+        "net_amount": 23.28,
+        "net_vol": 3.0
       },
       {
         "stock_id": "1260",
@@ -4016,6 +4082,96 @@
         "net_vol": 0.0
       },
       {
+        "stock_id": "6696",
+        "stock_name": "仁新*",
+        "buy_amount": 0.0,
+        "sell_amount": 10394500.0,
+        "buy_vol": 0.0,
+        "sell_vol": 91000.0,
+        "net_amount": -10394500.0,
+        "net_vol": -91000.0
+      },
+      {
+        "stock_id": "7947",
+        "stock_name": "補丁科",
+        "buy_amount": 2068622.0,
+        "sell_amount": 9719000.0,
+        "buy_vol": 5130.0,
+        "sell_vol": 24000.0,
+        "net_amount": -7650378.0,
+        "net_vol": -18870.0
+      },
+      {
+        "stock_id": "7729",
+        "stock_name": "仲恩生醫",
+        "buy_amount": 213065.0,
+        "sell_amount": 2087000.0,
+        "buy_vol": 1010.0,
+        "sell_vol": 10000.0,
+        "net_amount": -1873935.0,
+        "net_vol": -8990.0
+      },
+      {
+        "stock_id": "7762",
+        "stock_name": "吉晟生",
+        "buy_amount": 0.0,
+        "sell_amount": 546200.0,
+        "buy_vol": 0.0,
+        "sell_vol": 11000.0,
+        "net_amount": -546200.0,
+        "net_vol": -11000.0
+      },
+      {
+        "stock_id": "7974",
+        "stock_name": "數聯資安",
+        "buy_amount": 0.0,
+        "sell_amount": 492500.0,
+        "buy_vol": 0.0,
+        "sell_vol": 4700.0,
+        "net_amount": -492500.0,
+        "net_vol": -4700.0
+      },
+      {
+        "stock_id": "7975",
+        "stock_name": "佳宸",
+        "buy_amount": 0.0,
+        "sell_amount": 120000.0,
+        "buy_vol": 0.0,
+        "sell_vol": 120.0,
+        "net_amount": -120000.0,
+        "net_vol": -120.0
+      },
+      {
+        "stock_id": "6827",
+        "stock_name": "巨生醫",
+        "buy_amount": 0.0,
+        "sell_amount": 96000.0,
+        "buy_vol": 0.0,
+        "sell_vol": 5000.0,
+        "net_amount": -96000.0,
+        "net_vol": -5000.0
+      },
+      {
+        "stock_id": "6475",
+        "stock_name": "智賦科",
+        "buy_amount": 0.0,
+        "sell_amount": 75750.0,
+        "buy_vol": 0.0,
+        "sell_vol": 1500.0,
+        "net_amount": -75750.0,
+        "net_vol": -1500.0
+      },
+      {
+        "stock_id": "7965",
+        "stock_name": "昆桐",
+        "buy_amount": 0.0,
+        "sell_amount": 8620.0,
+        "buy_vol": 0.0,
+        "sell_vol": 10.0,
+        "net_amount": -8620.0,
+        "net_vol": -10.0
+      },
+      {
         "stock_id": "1269",
         "stock_name": "乾杯",
         "buy_amount": 0.0,
@@ -4026,176 +4182,126 @@
         "net_vol": 0.0
       },
       {
-        "stock_id": "7947",
-        "stock_name": "補丁科",
-        "buy_amount": 986900.0,
-        "sell_amount": 5106000.0,
-        "buy_vol": 2680.0,
-        "sell_vol": 13000.0,
-        "net_amount": -4119100.0,
-        "net_vol": -10320.0
-      },
-      {
-        "stock_id": "7729",
-        "stock_name": "仲恩生醫",
-        "buy_amount": 211000.0,
-        "sell_amount": 1920000.0,
-        "buy_vol": 1000.0,
-        "sell_vol": 9000.0,
-        "net_amount": -1709000.0,
-        "net_vol": -8000.0
-      },
-      {
-        "stock_id": "7887",
-        "stock_name": "宇川精材",
+        "stock_id": "1293",
+        "stock_name": "利統",
         "buy_amount": 0.0,
-        "sell_amount": 913800.0,
+        "sell_amount": 0.0,
         "buy_vol": 0.0,
-        "sell_vol": 10000.0,
-        "net_amount": -913800.0,
-        "net_vol": -10000.0
+        "sell_vol": 0.0,
+        "net_amount": 0.0,
+        "net_vol": 0.0
       },
       {
-        "stock_id": "7929",
-        "stock_name": "碩通",
-        "buy_amount": 11600.0,
-        "sell_amount": 462000.0,
-        "buy_vol": 50.0,
-        "sell_vol": 2000.0,
-        "net_amount": -450400.0,
-        "net_vol": -1950.0
-      },
-      {
-        "stock_id": "7942",
-        "stock_name": "東佑達",
+        "stock_id": "1343",
+        "stock_name": "旭東環保",
         "buy_amount": 0.0,
-        "sell_amount": 385000.0,
+        "sell_amount": 0.0,
         "buy_vol": 0.0,
-        "sell_vol": 1000.0,
-        "net_amount": -385000.0,
-        "net_vol": -1000.0
+        "sell_vol": 0.0,
+        "net_amount": 0.0,
+        "net_vol": 0.0
       },
       {
-        "stock_id": "7924",
-        "stock_name": "TLC-KY",
+        "stock_id": "1480",
+        "stock_name": "東盟開發",
         "buy_amount": 0.0,
-        "sell_amount": 253015.0,
+        "sell_amount": 0.0,
         "buy_vol": 0.0,
-        "sell_vol": 740.0,
-        "net_amount": -253015.0,
-        "net_vol": -740.0
+        "sell_vol": 0.0,
+        "net_amount": 0.0,
+        "net_vol": 0.0
       },
       {
-        "stock_id": "6475",
-        "stock_name": "智賦科",
-        "buy_amount": 90750.0,
-        "sell_amount": 287500.0,
-        "buy_vol": 1500.0,
-        "sell_vol": 5000.0,
-        "net_amount": -196750.0,
-        "net_vol": -3500.0
-      },
-      {
-        "stock_id": "3585",
-        "stock_name": "聯致",
-        "buy_amount": 393818.5,
-        "sell_amount": 522726.6,
-        "buy_vol": 8333.0,
-        "sell_vol": 11009.0,
-        "net_amount": -128908.1,
-        "net_vol": -2676.0
-      },
-      {
-        "stock_id": "3644",
-        "stock_name": "凌嘉科",
+        "stock_id": "1594",
+        "stock_name": "日高",
         "buy_amount": 0.0,
-        "sell_amount": 124000.0,
+        "sell_amount": 0.0,
         "buy_vol": 0.0,
-        "sell_vol": 400.0,
-        "net_amount": -124000.0,
-        "net_vol": -400.0
-      },
-      {
-        "stock_id": "6696",
-        "stock_name": "仁新*",
-        "buy_amount": 120000.0,
-        "sell_amount": 244000.0,
-        "buy_vol": 1000.0,
-        "sell_vol": 2000.0,
-        "net_amount": -124000.0,
-        "net_vol": -1000.0
-      },
-      {
-        "stock_id": "4431",
-        "stock_name": "敏成健康",
-        "buy_amount": 0.0,
-        "sell_amount": 75900.0,
-        "buy_vol": 0.0,
-        "sell_vol": 3000.0,
-        "net_amount": -75900.0,
-        "net_vol": -3000.0
-      },
-      {
-        "stock_id": "6827",
-        "stock_name": "巨生醫",
-        "buy_amount": 0.0,
-        "sell_amount": 62250.0,
-        "buy_vol": 0.0,
-        "sell_vol": 3000.0,
-        "net_amount": -62250.0,
-        "net_vol": -3000.0
-      },
-      {
-        "stock_id": "7965",
-        "stock_name": "昆桐",
-        "buy_amount": 9110.0,
-        "sell_amount": 68290.0,
-        "buy_vol": 10.0,
-        "sell_vol": 80.0,
-        "net_amount": -59180.0,
-        "net_vol": -70.0
+        "sell_vol": 0.0,
+        "net_amount": 0.0,
+        "net_vol": 0.0
       }
     ],
     "5": [
       {
         "stock_id": "4573",
         "stock_name": "高明鐵",
-        "buy_amount": 14712500.0,
+        "buy_amount": 22326000.0,
         "sell_amount": 709500.0,
-        "buy_vol": 38000.0,
+        "buy_vol": 57000.0,
         "sell_vol": 2000.0,
-        "net_amount": 14003000.0,
-        "net_vol": 36000.0
+        "net_amount": 21616500.0,
+        "net_vol": 55000.0
       },
       {
         "stock_id": "7901",
         "stock_name": "大大寬頻",
-        "buy_amount": 7645600.0,
+        "buy_amount": 19347100.0,
         "sell_amount": 0.0,
-        "buy_vol": 117000.0,
+        "buy_vol": 286000.0,
         "sell_vol": 0.0,
-        "net_amount": 7645600.0,
-        "net_vol": 117000.0
+        "net_amount": 19347100.0,
+        "net_vol": 286000.0
+      },
+      {
+        "stock_id": "3595",
+        "stock_name": "山太士",
+        "buy_amount": 2526710.0,
+        "sell_amount": 24650.0,
+        "buy_vol": 5010.0,
+        "sell_vol": 50.0,
+        "net_amount": 2502060.0,
+        "net_vol": 4960.0
       },
       {
         "stock_id": "7929",
         "stock_name": "碩通",
-        "buy_amount": 3017211.5,
-        "sell_amount": 906000.0,
-        "buy_vol": 13523.0,
-        "sell_vol": 4000.0,
-        "net_amount": 2111211.5,
-        "net_vol": 9523.0
+        "buy_amount": 3510911.5,
+        "sell_amount": 1129000.0,
+        "buy_vol": 15643.0,
+        "sell_vol": 5000.0,
+        "net_amount": 2381911.5,
+        "net_vol": 10643.0
       },
       {
         "stock_id": "7915",
         "stock_name": "廌家",
-        "buy_amount": 1586969.0,
+        "buy_amount": 2330983.0,
         "sell_amount": 0.0,
-        "buy_vol": 8363.0,
+        "buy_vol": 11626.0,
         "sell_vol": 0.0,
-        "net_amount": 1586969.0,
-        "net_vol": 8363.0
+        "net_amount": 2330983.0,
+        "net_vol": 11626.0
+      },
+      {
+        "stock_id": "7669",
+        "stock_name": "碩正科技",
+        "buy_amount": 1004000.0,
+        "sell_amount": 0.0,
+        "buy_vol": 2000.0,
+        "sell_vol": 0.0,
+        "net_amount": 1004000.0,
+        "net_vol": 2000.0
+      },
+      {
+        "stock_id": "7853",
+        "stock_name": "政美應用",
+        "buy_amount": 968500.0,
+        "sell_amount": 0.0,
+        "buy_vol": 3000.0,
+        "sell_vol": 0.0,
+        "net_amount": 968500.0,
+        "net_vol": 3000.0
+      },
+      {
+        "stock_id": "6826",
+        "stock_name": "和淞",
+        "buy_amount": 912500.0,
+        "sell_amount": 0.0,
+        "buy_vol": 3000.0,
+        "sell_vol": 0.0,
+        "net_amount": 912500.0,
+        "net_vol": 3000.0
       },
       {
         "stock_id": "4925",
@@ -4208,36 +4314,6 @@
         "net_vol": 10000.0
       },
       {
-        "stock_id": "7973",
-        "stock_name": "數位至匯",
-        "buy_amount": 2304530.0,
-        "sell_amount": 1708061.0,
-        "buy_vol": 15511.0,
-        "sell_vol": 15496.0,
-        "net_amount": 596469.0,
-        "net_vol": 15.0
-      },
-      {
-        "stock_id": "7974",
-        "stock_name": "數聯資安",
-        "buy_amount": 582124.0,
-        "sell_amount": 0.0,
-        "buy_vol": 4700.0,
-        "sell_vol": 0.0,
-        "net_amount": 582124.0,
-        "net_vol": 4700.0
-      },
-      {
-        "stock_id": "7934",
-        "stock_name": "鋒霈環境科技",
-        "buy_amount": 492710.0,
-        "sell_amount": 0.0,
-        "buy_vol": 1010.0,
-        "sell_vol": 0.0,
-        "net_amount": 492710.0,
-        "net_vol": 1010.0
-      },
-      {
         "stock_id": "7899",
         "stock_name": "景美",
         "buy_amount": 492000.0,
@@ -4248,104 +4324,94 @@
         "net_vol": 2000.0
       },
       {
-        "stock_id": "6826",
-        "stock_name": "和淞",
-        "buy_amount": 312500.0,
+        "stock_id": "7934",
+        "stock_name": "鋒霈環境科技",
+        "buy_amount": 488000.0,
         "sell_amount": 0.0,
         "buy_vol": 1000.0,
         "sell_vol": 0.0,
-        "net_amount": 312500.0,
+        "net_amount": 488000.0,
         "net_vol": 1000.0
-      },
-      {
-        "stock_id": "7975",
-        "stock_name": "佳宸",
-        "buy_amount": 134250.0,
-        "sell_amount": 0.0,
-        "buy_vol": 120.0,
-        "sell_vol": 0.0,
-        "net_amount": 134250.0,
-        "net_vol": 120.0
       },
       {
         "stock_id": "7759",
         "stock_name": "視航生醫",
-        "buy_amount": 157900.0,
+        "buy_amount": 208000.0,
         "sell_amount": 51900.0,
-        "buy_vol": 3000.0,
+        "buy_vol": 4000.0,
         "sell_vol": 1000.0,
-        "net_amount": 106000.0,
-        "net_vol": 2000.0
+        "net_amount": 156100.0,
+        "net_vol": 3000.0
       },
       {
         "stock_id": "7878",
         "stock_name": "藥祇",
-        "buy_amount": 289642.5,
-        "sell_amount": 209000.0,
-        "buy_vol": 3000.0,
-        "sell_vol": 2000.0,
-        "net_amount": 80642.5,
+        "buy_amount": 142892.5,
+        "sell_amount": 0.0,
+        "buy_vol": 1500.0,
+        "sell_vol": 0.0,
+        "net_amount": 142892.5,
+        "net_vol": 1500.0
+      },
+      {
+        "stock_id": "7974",
+        "stock_name": "數聯資安",
+        "buy_amount": 582124.0,
+        "sell_amount": 492500.0,
+        "buy_vol": 4700.0,
+        "sell_vol": 4700.0,
+        "net_amount": 89624.0,
+        "net_vol": 0.0
+      },
+      {
+        "stock_id": "1271",
+        "stock_name": "晨暉生技",
+        "buy_amount": 53600.0,
+        "sell_amount": 0.0,
+        "buy_vol": 1000.0,
+        "sell_vol": 0.0,
+        "net_amount": 53600.0,
         "net_vol": 1000.0
-      },
-      {
-        "stock_id": "6580",
-        "stock_name": "台睿",
-        "buy_amount": 61000.0,
-        "sell_amount": 0.0,
-        "buy_vol": 5000.0,
-        "sell_vol": 0.0,
-        "net_amount": 61000.0,
-        "net_vol": 5000.0
-      },
-      {
-        "stock_id": "6610",
-        "stock_name": "安成生技",
-        "buy_amount": 27250.0,
-        "sell_amount": 0.0,
-        "buy_vol": 2000.0,
-        "sell_vol": 0.0,
-        "net_amount": 27250.0,
-        "net_vol": 2000.0
       },
       {
         "stock_id": "7947",
         "stock_name": "補丁科",
-        "buy_amount": 2691070.0,
-        "sell_amount": 34568000.0,
-        "buy_vol": 7810.0,
-        "sell_vol": 96000.0,
-        "net_amount": -31876930.0,
-        "net_vol": -88190.0
+        "buy_amount": 4759692.0,
+        "sell_amount": 25721000.0,
+        "buy_vol": 12940.0,
+        "sell_vol": 69000.0,
+        "net_amount": -20961308.0,
+        "net_vol": -56060.0
       },
       {
         "stock_id": "7729",
         "stock_name": "仲恩生醫",
-        "buy_amount": 641500.0,
-        "sell_amount": 15812500.0,
-        "buy_vol": 3000.0,
+        "buy_amount": 854565.0,
+        "sell_amount": 16019500.0,
+        "buy_vol": 4010.0,
         "sell_vol": 75000.0,
-        "net_amount": -15171000.0,
-        "net_vol": -72000.0
+        "net_amount": -15164935.0,
+        "net_vol": -70990.0
+      },
+      {
+        "stock_id": "6696",
+        "stock_name": "仁新*",
+        "buy_amount": 509850.0,
+        "sell_amount": 12284500.0,
+        "buy_vol": 4500.0,
+        "sell_vol": 109000.0,
+        "net_amount": -11774650.0,
+        "net_vol": -104500.0
       },
       {
         "stock_id": "5235",
         "stock_name": "金運",
         "buy_amount": 0.0,
-        "sell_amount": 6002900.0,
+        "sell_amount": 3212900.0,
         "buy_vol": 0.0,
-        "sell_vol": 115000.0,
-        "net_amount": -6002900.0,
-        "net_vol": -115000.0
-      },
-      {
-        "stock_id": "7762",
-        "stock_name": "吉晟生",
-        "buy_amount": 0.0,
-        "sell_amount": 2924900.0,
-        "buy_vol": 0.0,
-        "sell_vol": 60000.0,
-        "net_amount": -2924900.0,
-        "net_vol": -60000.0
+        "sell_vol": 61000.0,
+        "net_amount": -3212900.0,
+        "net_vol": -61000.0
       },
       {
         "stock_id": "7887",
@@ -4358,14 +4424,24 @@
         "net_vol": -31000.0
       },
       {
-        "stock_id": "6696",
-        "stock_name": "仁新*",
-        "buy_amount": 576350.0,
-        "sell_amount": 1890000.0,
-        "buy_vol": 5000.0,
-        "sell_vol": 18000.0,
-        "net_amount": -1313650.0,
-        "net_vol": -13000.0
+        "stock_id": "7762",
+        "stock_name": "吉晟生",
+        "buy_amount": 0.0,
+        "sell_amount": 2746900.0,
+        "buy_vol": 0.0,
+        "sell_vol": 56000.0,
+        "net_amount": -2746900.0,
+        "net_vol": -56000.0
+      },
+      {
+        "stock_id": "7973",
+        "stock_name": "數位至匯",
+        "buy_amount": 0.0,
+        "sell_amount": 1708061.0,
+        "buy_vol": 0.0,
+        "sell_vol": 15496.0,
+        "net_amount": -1708061.0,
+        "net_vol": -15496.0
       },
       {
         "stock_id": "7883",
@@ -4378,34 +4454,14 @@
         "net_vol": -5000.0
       },
       {
-        "stock_id": "3644",
-        "stock_name": "凌嘉科",
-        "buy_amount": 0.0,
-        "sell_amount": 1017000.0,
-        "buy_vol": 0.0,
-        "sell_vol": 3400.0,
-        "net_amount": -1017000.0,
-        "net_vol": -3400.0
-      },
-      {
         "stock_id": "6827",
         "stock_name": "巨生醫",
         "buy_amount": 0.0,
-        "sell_amount": 794150.0,
+        "sell_amount": 871600.0,
         "buy_vol": 0.0,
-        "sell_vol": 38000.0,
-        "net_amount": -794150.0,
-        "net_vol": -38000.0
-      },
-      {
-        "stock_id": "3595",
-        "stock_name": "山太士",
-        "buy_amount": 966490.0,
-        "sell_amount": 1477500.0,
-        "buy_vol": 2030.0,
-        "sell_vol": 3000.0,
-        "net_amount": -511010.0,
-        "net_vol": -970.0
+        "sell_vol": 42000.0,
+        "net_amount": -871600.0,
+        "net_vol": -42000.0
       },
       {
         "stock_id": "7924",
@@ -4418,6 +4474,16 @@
         "net_vol": -1050.0
       },
       {
+        "stock_id": "6475",
+        "stock_name": "智賦科",
+        "buy_amount": 90750.0,
+        "sell_amount": 363250.0,
+        "buy_vol": 1500.0,
+        "sell_vol": 6500.0,
+        "net_amount": -272500.0,
+        "net_vol": -5000.0
+      },
+      {
         "stock_id": "4548",
         "stock_name": "名超",
         "buy_amount": 0.0,
@@ -4428,86 +4494,96 @@
         "net_vol": -3000.0
       },
       {
-        "stock_id": "1271",
-        "stock_name": "晨暉生技",
+        "stock_id": "7427",
+        "stock_name": "華上生醫",
         "buy_amount": 0.0,
-        "sell_amount": 203400.0,
+        "sell_amount": 144750.0,
         "buy_vol": 0.0,
-        "sell_vol": 4000.0,
-        "net_amount": -203400.0,
-        "net_vol": -4000.0
+        "sell_vol": 3000.0,
+        "net_amount": -144750.0,
+        "net_vol": -3000.0
       },
       {
-        "stock_id": "7917",
-        "stock_name": "源傑科技",
+        "stock_id": "3644",
+        "stock_name": "凌嘉科",
         "buy_amount": 0.0,
-        "sell_amount": 202500.0,
+        "sell_amount": 124000.0,
         "buy_vol": 0.0,
-        "sell_vol": 1000.0,
-        "net_amount": -202500.0,
-        "net_vol": -1000.0
+        "sell_vol": 400.0,
+        "net_amount": -124000.0,
+        "net_vol": -400.0
       },
       {
-        "stock_id": "6475",
-        "stock_name": "智賦科",
-        "buy_amount": 90750.0,
-        "sell_amount": 287500.0,
-        "buy_vol": 1500.0,
-        "sell_vol": 5000.0,
-        "net_amount": -196750.0,
-        "net_vol": -3500.0
+        "stock_id": "3585",
+        "stock_name": "聯致",
+        "buy_amount": 568646.15,
+        "sell_amount": 652751.6,
+        "buy_vol": 12269.0,
+        "sell_vol": 14009.0,
+        "net_amount": -84105.45,
+        "net_vol": -1740.0
       }
     ],
     "10": [
       {
         "stock_id": "4573",
         "stock_name": "高明鐵",
-        "buy_amount": 15435500.0,
+        "buy_amount": 23049000.0,
         "sell_amount": 1913500.0,
-        "buy_vol": 40000.0,
+        "buy_vol": 59000.0,
         "sell_vol": 6000.0,
-        "net_amount": 13522000.0,
-        "net_vol": 34000.0
+        "net_amount": 21135500.0,
+        "net_vol": 53000.0
       },
       {
         "stock_id": "7901",
         "stock_name": "大大寬頻",
-        "buy_amount": 7645600.0,
+        "buy_amount": 19347100.0,
         "sell_amount": 0.0,
-        "buy_vol": 117000.0,
+        "buy_vol": 286000.0,
         "sell_vol": 0.0,
-        "net_amount": 7645600.0,
-        "net_vol": 117000.0
+        "net_amount": 19347100.0,
+        "net_vol": 286000.0
       },
       {
         "stock_id": "3595",
         "stock_name": "山太士",
-        "buy_amount": 7284990.0,
-        "sell_amount": 2531550.0,
-        "buy_vol": 13050.0,
-        "sell_vol": 5700.0,
-        "net_amount": 4753440.0,
-        "net_vol": 7350.0
+        "buy_amount": 8854990.0,
+        "sell_amount": 2556200.0,
+        "buy_vol": 16050.0,
+        "sell_vol": 5750.0,
+        "net_amount": 6298790.0,
+        "net_vol": 10300.0
       },
       {
         "stock_id": "7929",
         "stock_name": "碩通",
-        "buy_amount": 5957211.5,
-        "sell_amount": 1701000.0,
-        "buy_vol": 27523.0,
-        "sell_vol": 8000.0,
-        "net_amount": 4256211.5,
-        "net_vol": 19523.0
+        "buy_amount": 6450911.5,
+        "sell_amount": 1924000.0,
+        "buy_vol": 29643.0,
+        "sell_vol": 9000.0,
+        "net_amount": 4526911.5,
+        "net_vol": 20643.0
       },
       {
         "stock_id": "7915",
         "stock_name": "廌家",
-        "buy_amount": 1739897.5,
+        "buy_amount": 2484031.5,
         "sell_amount": 0.0,
-        "buy_vol": 9386.0,
+        "buy_vol": 12650.0,
         "sell_vol": 0.0,
-        "net_amount": 1739897.5,
-        "net_vol": 9386.0
+        "net_amount": 2484031.5,
+        "net_vol": 12650.0
+      },
+      {
+        "stock_id": "7669",
+        "stock_name": "碩正科技",
+        "buy_amount": 1970000.0,
+        "sell_amount": 0.0,
+        "buy_vol": 4000.0,
+        "sell_vol": 0.0,
+        "net_amount": 1970000.0,
+        "net_vol": 4000.0
       },
       {
         "stock_id": "7918",
@@ -4517,16 +4593,6 @@
         "buy_vol": 2000.0,
         "sell_vol": 0.0,
         "net_amount": 969500.0,
-        "net_vol": 2000.0
-      },
-      {
-        "stock_id": "7669",
-        "stock_name": "碩正科技",
-        "buy_amount": 966000.0,
-        "sell_amount": 0.0,
-        "buy_vol": 2000.0,
-        "sell_vol": 0.0,
-        "net_amount": 966000.0,
         "net_vol": 2000.0
       },
       {
@@ -4560,14 +4626,14 @@
         "net_vol": 15.0
       },
       {
-        "stock_id": "7974",
-        "stock_name": "數聯資安",
-        "buy_amount": 582124.0,
+        "stock_id": "7934",
+        "stock_name": "鋒霈環境科技",
+        "buy_amount": 502930.0,
         "sell_amount": 0.0,
-        "buy_vol": 4700.0,
+        "buy_vol": 1030.0,
         "sell_vol": 0.0,
-        "net_amount": 582124.0,
-        "net_vol": 4700.0
+        "net_amount": 502930.0,
+        "net_vol": 1030.0
       },
       {
         "stock_id": "7899",
@@ -4578,16 +4644,6 @@
         "sell_vol": 0.0,
         "net_amount": 492000.0,
         "net_vol": 2000.0
-      },
-      {
-        "stock_id": "7934",
-        "stock_name": "鋒霈環境科技",
-        "buy_amount": 502930.0,
-        "sell_amount": 10980.0,
-        "buy_vol": 1030.0,
-        "sell_vol": 20.0,
-        "net_amount": 491950.0,
-        "net_vol": 1010.0
       },
       {
         "stock_id": "7866",
@@ -4610,44 +4666,54 @@
         "net_vol": 5000.0
       },
       {
+        "stock_id": "7759",
+        "stock_name": "視航生醫",
+        "buy_amount": 357500.0,
+        "sell_amount": 196350.45,
+        "buy_vol": 7000.0,
+        "sell_vol": 4000.0,
+        "net_amount": 161149.55,
+        "net_vol": 3000.0
+      },
+      {
         "stock_id": "7947",
         "stock_name": "補丁科",
-        "buy_amount": 5396260.0,
-        "sell_amount": 59261000.0,
-        "buy_vol": 15340.0,
-        "sell_vol": 159000.0,
-        "net_amount": -53864740.0,
-        "net_vol": -143660.0
+        "buy_amount": 7464882.0,
+        "sell_amount": 66324500.0,
+        "buy_vol": 20470.0,
+        "sell_vol": 177000.0,
+        "net_amount": -58859618.0,
+        "net_vol": -156530.0
       },
       {
         "stock_id": "7729",
         "stock_name": "仲恩生醫",
-        "buy_amount": 940295.0,
-        "sell_amount": 32364750.0,
-        "buy_vol": 4270.0,
-        "sell_vol": 147400.0,
-        "net_amount": -31424455.0,
-        "net_vol": -143130.0
-      },
-      {
-        "stock_id": "7887",
-        "stock_name": "宇川精材",
-        "buy_amount": 97000.0,
-        "sell_amount": 10231900.0,
-        "buy_vol": 1000.0,
-        "sell_vol": 121000.0,
-        "net_amount": -10134900.0,
-        "net_vol": -120000.0
+        "buy_amount": 1153360.0,
+        "sell_amount": 30198600.0,
+        "buy_vol": 5280.0,
+        "sell_vol": 142100.0,
+        "net_amount": -29045240.0,
+        "net_vol": -136820.0
       },
       {
         "stock_id": "6696",
         "stock_name": "仁新*",
         "buy_amount": 966415.0,
-        "sell_amount": 9266813.0,
+        "sell_amount": 19333150.0,
         "buy_vol": 7560.0,
-        "sell_vol": 74301.0,
-        "net_amount": -8300398.0,
-        "net_vol": -66741.0
+        "sell_vol": 163300.0,
+        "net_amount": -18366735.0,
+        "net_vol": -155740.0
+      },
+      {
+        "stock_id": "7887",
+        "stock_name": "宇川精材",
+        "buy_amount": 0.0,
+        "sell_amount": 9314600.0,
+        "buy_vol": 0.0,
+        "sell_vol": 111000.0,
+        "net_amount": -9314600.0,
+        "net_vol": -111000.0
       },
       {
         "stock_id": "5235",
@@ -4662,22 +4728,22 @@
       {
         "stock_id": "7853",
         "stock_name": "政美應用",
-        "buy_amount": 11700.0,
+        "buy_amount": 980200.0,
         "sell_amount": 5894500.0,
-        "buy_vol": 45.0,
+        "buy_vol": 3045.0,
         "sell_vol": 22000.0,
-        "net_amount": -5882800.0,
-        "net_vol": -21955.0
+        "net_amount": -4914300.0,
+        "net_vol": -18955.0
       },
       {
-        "stock_id": "6827",
-        "stock_name": "巨生醫",
+        "stock_id": "7762",
+        "stock_name": "吉晟生",
         "buy_amount": 0.0,
-        "sell_amount": 4540650.0,
+        "sell_amount": 3708600.0,
         "buy_vol": 0.0,
-        "sell_vol": 221000.0,
-        "net_amount": -4540650.0,
-        "net_vol": -221000.0
+        "sell_vol": 76000.0,
+        "net_amount": -3708600.0,
+        "net_vol": -76000.0
       },
       {
         "stock_id": "7961",
@@ -4690,24 +4756,24 @@
         "net_vol": -50000.0
       },
       {
-        "stock_id": "7762",
-        "stock_name": "吉晟生",
+        "stock_id": "6827",
+        "stock_name": "巨生醫",
         "buy_amount": 0.0,
-        "sell_amount": 3162400.0,
+        "sell_amount": 2769900.0,
         "buy_vol": 0.0,
-        "sell_vol": 65000.0,
-        "net_amount": -3162400.0,
-        "net_vol": -65000.0
+        "sell_vol": 134000.0,
+        "net_amount": -2769900.0,
+        "net_vol": -134000.0
       },
       {
         "stock_id": "7966",
         "stock_name": "璦司柏",
         "buy_amount": 0.0,
-        "sell_amount": 2938155.0,
+        "sell_amount": 2128000.0,
         "buy_vol": 0.0,
-        "sell_vol": 18001.0,
-        "net_amount": -2938155.0,
-        "net_vol": -18001.0
+        "sell_vol": 13000.0,
+        "net_amount": -2128000.0,
+        "net_vol": -13000.0
       },
       {
         "stock_id": "7815",
@@ -4720,6 +4786,16 @@
         "net_vol": -8000.0
       },
       {
+        "stock_id": "6826",
+        "stock_name": "和淞",
+        "buy_amount": 912500.0,
+        "sell_amount": 2528000.0,
+        "buy_vol": 3000.0,
+        "sell_vol": 9000.0,
+        "net_amount": -1615500.0,
+        "net_vol": -6000.0
+      },
+      {
         "stock_id": "7883",
         "stock_name": "饗賓",
         "buy_amount": 0.0,
@@ -4730,76 +4806,66 @@
         "net_vol": -5000.0
       },
       {
-        "stock_id": "6826",
-        "stock_name": "和淞",
-        "buy_amount": 1581500.0,
-        "sell_amount": 2528000.0,
-        "buy_vol": 5000.0,
-        "sell_vol": 9000.0,
-        "net_amount": -946500.0,
-        "net_vol": -4000.0
+        "stock_id": "6475",
+        "stock_name": "智賦科",
+        "buy_amount": 90750.0,
+        "sell_amount": 363250.0,
+        "buy_vol": 1500.0,
+        "sell_vol": 6500.0,
+        "net_amount": -272500.0,
+        "net_vol": -5000.0
       },
       {
-        "stock_id": "7754",
-        "stock_name": "安基生技",
-        "buy_amount": 662400.0,
-        "sell_amount": 1100000.0,
-        "buy_vol": 10000.0,
-        "sell_vol": 17000.0,
-        "net_amount": -437600.0,
-        "net_vol": -7000.0
-      },
-      {
-        "stock_id": "3585",
-        "stock_name": "聯致",
-        "buy_amount": 2102856.05,
-        "sell_amount": 2425636.6,
-        "buy_vol": 47746.0,
-        "sell_vol": 56629.0,
-        "net_amount": -322780.5500000003,
-        "net_vol": -8883.0
+        "stock_id": "7871",
+        "stock_name": "安立璽榮-KY",
+        "buy_amount": 0.0,
+        "sell_amount": 265600.0,
+        "buy_vol": 0.0,
+        "sell_vol": 3000.0,
+        "net_amount": -265600.0,
+        "net_vol": -3000.0
       }
     ],
     "20": [
       {
         "stock_id": "4573",
         "stock_name": "高明鐵",
-        "buy_amount": 28253500.0,
+        "buy_amount": 35867000.0,
         "sell_amount": 11247500.0,
-        "buy_vol": 71000.0,
+        "buy_vol": 90000.0,
         "sell_vol": 27000.0,
-        "net_amount": 17006000.0,
-        "net_vol": 44000.0
-      },
-      {
-        "stock_id": "3595",
-        "stock_name": "山太士",
-        "buy_amount": 15245000.0,
-        "sell_amount": 5473050.0,
-        "buy_vol": 25180.0,
-        "sell_vol": 10810.0,
-        "net_amount": 9771950.0,
-        "net_vol": 14370.0
+        "net_amount": 24619500.0,
+        "net_vol": 63000.0
       },
       {
         "stock_id": "7901",
         "stock_name": "大大寬頻",
-        "buy_amount": 7645600.0,
+        "buy_amount": 19347100.0,
         "sell_amount": 0.0,
-        "buy_vol": 117000.0,
+        "buy_vol": 286000.0,
         "sell_vol": 0.0,
-        "net_amount": 7645600.0,
-        "net_vol": 117000.0
+        "net_amount": 19347100.0,
+        "net_vol": 286000.0
+      },
+      {
+        "stock_id": "3595",
+        "stock_name": "山太士",
+        "buy_amount": 16815000.0,
+        "sell_amount": 5435900.0,
+        "buy_vol": 28180.0,
+        "sell_vol": 10780.0,
+        "net_amount": 11379100.0,
+        "net_vol": 17400.0
       },
       {
         "stock_id": "7669",
         "stock_name": "碩正科技",
-        "buy_amount": 7436000.0,
+        "buy_amount": 8440000.0,
         "sell_amount": 0.0,
-        "buy_vol": 14000.0,
+        "buy_vol": 16000.0,
         "sell_vol": 0.0,
-        "net_amount": 7436000.0,
-        "net_vol": 14000.0
+        "net_amount": 8440000.0,
+        "net_vol": 16000.0
       },
       {
         "stock_id": "7918",
@@ -4814,12 +4880,22 @@
       {
         "stock_id": "7929",
         "stock_name": "碩通",
-        "buy_amount": 5957211.5,
-        "sell_amount": 1701000.0,
-        "buy_vol": 27523.0,
-        "sell_vol": 8000.0,
-        "net_amount": 4256211.5,
-        "net_vol": 19523.0
+        "buy_amount": 6450911.5,
+        "sell_amount": 1924000.0,
+        "buy_vol": 29643.0,
+        "sell_vol": 9000.0,
+        "net_amount": 4526911.5,
+        "net_vol": 20643.0
+      },
+      {
+        "stock_id": "7915",
+        "stock_name": "廌家",
+        "buy_amount": 2494409.0,
+        "sell_amount": 0.0,
+        "buy_vol": 12701.0,
+        "sell_vol": 0.0,
+        "net_amount": 2494409.0,
+        "net_vol": 12701.0
       },
       {
         "stock_id": "6920",
@@ -4830,16 +4906,6 @@
         "sell_vol": 0.0,
         "net_amount": 2263765.5,
         "net_vol": 29161.0
-      },
-      {
-        "stock_id": "7915",
-        "stock_name": "廌家",
-        "buy_amount": 1750345.0,
-        "sell_amount": 0.0,
-        "buy_vol": 9436.0,
-        "sell_vol": 0.0,
-        "net_amount": 1750345.0,
-        "net_vol": 9436.0
       },
       {
         "stock_id": "7959",
@@ -4872,16 +4938,6 @@
         "net_vol": 15.0
       },
       {
-        "stock_id": "7974",
-        "stock_name": "數聯資安",
-        "buy_amount": 582124.0,
-        "sell_amount": 0.0,
-        "buy_vol": 4700.0,
-        "sell_vol": 0.0,
-        "net_amount": 582124.0,
-        "net_vol": 4700.0
-      },
-      {
         "stock_id": "7934",
         "stock_name": "鋒霈環境科技",
         "buy_amount": 590140.0,
@@ -4912,44 +4968,44 @@
         "net_vol": 7000.0
       },
       {
+        "stock_id": "7899",
+        "stock_name": "景美",
+        "buy_amount": 492000.0,
+        "sell_amount": 14222.0,
+        "buy_vol": 2000.0,
+        "sell_vol": 54.0,
+        "net_amount": 477778.0,
+        "net_vol": 1946.0
+      },
+      {
         "stock_id": "7947",
         "stock_name": "補丁科",
-        "buy_amount": 5396260.0,
-        "sell_amount": 88703000.0,
-        "buy_vol": 15340.0,
-        "sell_vol": 211000.0,
-        "net_amount": -83306740.0,
-        "net_vol": -195660.0
+        "buy_amount": 7464882.0,
+        "sell_amount": 98422000.0,
+        "buy_vol": 20470.0,
+        "sell_vol": 235000.0,
+        "net_amount": -90957118.0,
+        "net_vol": -214530.0
       },
       {
         "stock_id": "7729",
         "stock_name": "仲恩生醫",
-        "buy_amount": 977695.0,
-        "sell_amount": 56880750.0,
-        "buy_vol": 4470.0,
+        "buy_amount": 1190760.0,
+        "sell_amount": 57055750.0,
+        "buy_vol": 5480.0,
         "sell_vol": 258900.0,
-        "net_amount": -55903055.0,
-        "net_vol": -254430.0
+        "net_amount": -55864990.0,
+        "net_vol": -253420.0
       },
       {
         "stock_id": "6696",
         "stock_name": "仁新*",
-        "buy_amount": 2428384.5,
-        "sell_amount": 14643913.0,
-        "buy_vol": 16331.0,
-        "sell_vol": 106051.0,
-        "net_amount": -12215528.5,
-        "net_vol": -89720.0
-      },
-      {
-        "stock_id": "5235",
-        "stock_name": "金運",
-        "buy_amount": 0.0,
-        "sell_amount": 9397477.75,
-        "buy_vol": 0.0,
-        "sell_vol": 184155.0,
-        "net_amount": -9397477.75,
-        "net_vol": -184155.0
+        "buy_amount": 2425204.5,
+        "sell_amount": 24719413.0,
+        "buy_vol": 16311.0,
+        "sell_vol": 195051.0,
+        "net_amount": -22294208.5,
+        "net_vol": -178740.0
       },
       {
         "stock_id": "7887",
@@ -4962,24 +5018,44 @@
         "net_vol": -111775.0
       },
       {
+        "stock_id": "5235",
+        "stock_name": "金運",
+        "buy_amount": 0.0,
+        "sell_amount": 8912477.75,
+        "buy_vol": 0.0,
+        "sell_vol": 174155.0,
+        "net_amount": -8912477.75,
+        "net_vol": -174155.0
+      },
+      {
         "stock_id": "7853",
         "stock_name": "政美應用",
-        "buy_amount": 11700.0,
+        "buy_amount": 980200.0,
         "sell_amount": 7482000.0,
-        "buy_vol": 45.0,
+        "buy_vol": 3045.0,
         "sell_vol": 27000.0,
-        "net_amount": -7470300.0,
-        "net_vol": -26955.0
+        "net_amount": -6501800.0,
+        "net_vol": -23955.0
       },
       {
         "stock_id": "6827",
         "stock_name": "巨生醫",
         "buy_amount": 0.0,
-        "sell_amount": 5364600.0,
+        "sell_amount": 5460600.0,
         "buy_vol": 0.0,
-        "sell_vol": 266000.0,
-        "net_amount": -5364600.0,
-        "net_vol": -266000.0
+        "sell_vol": 271000.0,
+        "net_amount": -5460600.0,
+        "net_vol": -271000.0
+      },
+      {
+        "stock_id": "7762",
+        "stock_name": "吉晟生",
+        "buy_amount": 0.0,
+        "sell_amount": 4595550.0,
+        "buy_vol": 0.0,
+        "sell_vol": 94000.0,
+        "net_amount": -4595550.0,
+        "net_vol": -94000.0
       },
       {
         "stock_id": "7942",
@@ -4990,16 +5066,6 @@
         "sell_vol": 17005.0,
         "net_amount": -4436852.5,
         "net_vol": -9000.0
-      },
-      {
-        "stock_id": "7762",
-        "stock_name": "吉晟生",
-        "buy_amount": 0.0,
-        "sell_amount": 4049350.0,
-        "buy_vol": 0.0,
-        "sell_vol": 83000.0,
-        "net_amount": -4049350.0,
-        "net_vol": -83000.0
       },
       {
         "stock_id": "7961",
@@ -5042,16 +5108,6 @@
         "net_vol": -5000.0
       },
       {
-        "stock_id": "6826",
-        "stock_name": "和淞",
-        "buy_amount": 1581500.0,
-        "sell_amount": 2528000.0,
-        "buy_vol": 5000.0,
-        "sell_vol": 9000.0,
-        "net_amount": -946500.0,
-        "net_vol": -4000.0
-      },
-      {
         "stock_id": "7932",
         "stock_name": "昱鐳應材",
         "buy_amount": 0.0,
@@ -5060,6 +5116,16 @@
         "sell_vol": 4000.0,
         "net_amount": -696000.0,
         "net_vol": -4000.0
+      },
+      {
+        "stock_id": "7917",
+        "stock_name": "源傑科技",
+        "buy_amount": 269500.0,
+        "sell_amount": 651850.0,
+        "buy_vol": 1000.0,
+        "sell_vol": 2900.0,
+        "net_amount": -382350.0,
+        "net_vol": -1900.0
       }
     ]
   },
