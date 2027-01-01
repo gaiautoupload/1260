@@ -4192,7 +4192,7 @@
             "date": "20260804",
             "side": "add",
             "label": "重大加碼",
-            "net_amount": 120149.99999999999,
+            "net_amount": 120150.0,
             "net_lots": 3.0,
             "event_close": 39.4,
             "inventory_retention": 1.0,
